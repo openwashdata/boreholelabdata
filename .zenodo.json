@@ -1,0 +1,36 @@
+{
+  "title": "Borehole Water Quality Laboratory Results, Malawi 2017 to 2019",
+  "description": "<p>This dataset contains comprehensive records of water quality test results collected from various water points across Malawi between 2017 and 2019.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/boreholelabdata/\">https://openwashdata.github.io/boreholelabdata/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Mhango, Emmanuel",
+      "orcid": "0000-0003-3197-6244"
+    },
+    {
+      "name": "Paterson, Finlay"
+    },
+    {
+      "name": "Rattray, Jamie"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "water quality", "groundwater", "boreholes", "Malawi"],
+  "version": "1.0.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/boreholelabdata",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/boreholelabdata/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
